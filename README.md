@@ -1,6 +1,7 @@
 # CampusConnect – College Event Management System
 
 CampusConnect is a complete, professional, end-to-end **Advanced Java Web Application** built for college practical submission and viva demonstration. 
+(5th Sem ADVANCE JAVA Project)
 
 The application is engineered strictly with mandatory college technologies: **Java Servlets**, **JSP (JavaServer Pages)**, **JDBC (Java Database Connectivity)**, and **MySQL 8.0**, running on **Apache Tomcat** and built using **Maven** in **Eclipse IDE**.
 
